@@ -19,8 +19,7 @@
 
 - 🌱 Currently learning **Web Dev**  
 - 💼 Working on **Web Dev Assignments & Hacktoberfest 2025 Projects**  
-- 🤝 Open Source Contributor @ **Hacktoberfest’25**  
-- 💬 Ask me about **HTML, CSS, and creative frontend design**  
+- 🤝 Open Source Contributor @ **Hacktoberfest’25**    
 - 📫 Reach me at **safiyababajan2007@gmail.com**  
 - ⚡ Fun fact: I believe **Chai ☕ + Code 💻 = Happiness 🔥**
 
